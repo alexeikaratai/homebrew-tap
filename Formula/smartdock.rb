@@ -1,8 +1,8 @@
 class Smartdock < Formula
   desc "Automatically switch Dock settings when external monitor connects"
   homepage "https://github.com/alexeikaratai/smartdock"
-  url "https://github.com/alexeikaratai/smartdock/archive/refs/tags/v3.0.2.tar.gz"
-  sha256 "859d635d3f3bc78d8619346609b8c97c274e0d6dc23b343a61bf7fc04795775b"
+  url "https://github.com/alexeikaratai/smartdock/archive/refs/tags/v3.0.3.tar.gz"
+  sha256 "8d60d98a9ff94423011403150533723b63726012af37b0c88be6e9464147ccbe"
   license "MIT"
 
   # Xcode 26, not 16: the package declares `swift-tools-version: 6.2`, and Swift 6.2 first
