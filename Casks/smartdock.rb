@@ -1,6 +1,6 @@
 cask "smartdock" do
-  version "3.0.3"
-  sha256 "4b8977c1650c45e2dd61c40d6881887146df7493c44a2b5361964017feb1dc82"
+  version "3.0.4"
+  sha256 "ac41bb8a0abd450f8bb1509407772d817ee0c1fa48d2934b4f74203b45ad4c23"
 
   url "https://github.com/alexeikaratai/smartdock/releases/download/v#{version}/SmartDock-#{version}.zip"
   name "SmartDock"
