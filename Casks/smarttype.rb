@@ -1,6 +1,6 @@
 cask "smarttype" do
-  version "0.3.4"
-  sha256 "b6c7b766f779b9a1ddcb5818fa8ade41a65ab3b8ea0d72baeaabcc2dce219841"
+  version "0.3.5"
+  sha256 "69faceb89062682365998a89bffc9324016e6b0d612bf5a5311a817b2a3f50c9"
 
   url "https://github.com/alexeikaratai/smarttype/releases/download/v#{version}/SmartType-#{version}.zip"
   name "SmartType"

@@ -1,8 +1,8 @@
 class Smarttype < Formula
   desc "Fix text typed in the wrong keyboard layout and translate selections"
   homepage "https://github.com/alexeikaratai/smarttype"
-  url "https://github.com/alexeikaratai/smarttype/archive/refs/tags/v0.3.4.tar.gz"
-  sha256 "d9255b0ba41983a8b88a413e79e7bc067178f505170b3486eaa0602d969e65fb"
+  url "https://github.com/alexeikaratai/smarttype/archive/refs/tags/v0.3.5.tar.gz"
+  sha256 "0be7da2a31a84c121b2753e6876d78f08bb0909886a0dfa7355739def4a8cbfd"
   license "MIT"
 
   # macOS 26's SDK, for Liquid Glass and the translation API; Xcode's xcstringstool,
